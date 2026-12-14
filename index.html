@@ -1,373 +1,387 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Wanderly | Travel & Tours</title>
-
-    <link rel="stylesheet" href="css/index.css">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
-
-</head>
-
-<body>
-
-<!-- NAVIGATION BAR -->
-
-<header class="navbar">
-
-    <a href="index.html" class="logo">
-        <span class="logo-symbol">▲</span>
-
-        <div>
-            <h2>Wanderly</h2>
-            <small>TRAVEL & TOURS</small>
-        </div>
-    </a>
-
-    <nav class="nav-links" id="navLinks">
-        <a href="index.html" class="active">Home</a>
-        <a href="destinations.html">Destinations</a>
-        <a href="about.html">About</a>
-        <a href="packages.html">Tour & Packages</a>
-        <a href="tour-details.html">Tour Details</a>
-        <a href="booking.html">Booking</a>
-        <a href="contact.html">Contact</a>
-    </nav>
-
-    <div class="nav-right">
-
-        <button class="search-btn" aria-label="Search">⌕</button>
-
-        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
-
-        <a href="booking.html" class="plan-btn">
-            Plan Your Trip →
-        </a>
-
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Wanderly | Travel &amp; Tours
+  </title>
+  <link href="css/index.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700;800&amp;family=Dancing+Script:wght@600;700&amp;display=swap" rel="stylesheet"/>
+ </head>
+ <body>
+  <!-- NAVIGATION BAR -->
+  <header class="navbar">
+   <a class="logo" href="index.html">
+    <span class="logo-symbol">
+     
+    </span>
+    <div>
+     <h2>
+      Wanderly
+     </h2>
+     <small>
+      TRAVEL &amp; TOURS
+     </small>
     </div>
-
-</header>
-
-
-<!-- HERO SECTION -->
-
-<section class="hero">
-
-    <div class="hero-overlay"></div>
-
-    <div class="hero-content">
-
-        <span class="eyebrow">
-            EXPLORE • DISCOVER • EXPERIENCE
-        </span>
-
-        <h1>
-            Your Next
-            <span>Adventure</span>
-            Awaits
-        </h1>
-
-        <p>
-            From breathtaking landscapes to vibrant cultures,
+   </a>
+   <nav class="nav-links" id="navLinks">
+    <a class="active" href="index.html">
+     Home
+    </a>
+    <a href="destinations.html">
+     Destinations
+    </a>
+    <a href="about.html">
+     About
+    </a>
+    <a href="packages.html">
+     Tour &amp; Packages
+    </a>
+    <a href="tour-details.html">
+     Tour Details
+    </a>
+    <a href="booking.html">
+     Booking
+    </a>
+    <a href="contact.html">
+     Contact
+    </a>
+   </nav>
+   <div class="nav-right">
+    <button aria-label="Search" class="search-btn">
+     ⌕
+    </button>
+    <button aria-controls="navLinks" aria-expanded="false" aria-label="Open menu" class="menu-btn" id="menuBtn">
+     ☰
+    </button>
+    <a class="plan-btn" href="booking.html">
+     Plan Your Trip →
+    </a>
+   </div>
+  </header>
+  <!-- HERO SECTION -->
+  <section class="hero">
+   <div class="hero-overlay">
+   </div>
+   <div class="hero-content">
+    <span class="eyebrow">
+     EXPLORE • DISCOVER • EXPERIENCE
+    </span>
+    <h1>
+     Your Next
+     <span>
+      Adventure
+     </span>
+     Awaits
+    </h1>
+    <p>
+     From breathtaking landscapes to vibrant cultures,
             we create unforgettable travel experiences
             just for you.
-        </p>
-
-        <a href="destinations.html" class="primary-btn">
-            Explore Destinations →
-        </a>
-
-    </div>
-
-    <div class="hero-note">
-        Travel More<br>
-        Worry Less
-    </div>
-
-</section>
-
-
-<!-- TOP DESTINATIONS -->
-
-<section class="destinations">
-
-    <div class="section-heading">
-
-        <span class="section-label">TOP DESTINATIONS</span>
-
-        <h2>Hidden Gems Around Salone</h2>
-
-        <p>
-            From tropical beaches to historic cities,
+    </p>
+    <a class="primary-btn" href="destinations.html">
+     Explore Destinations →
+    </a>
+   </div>
+   <div class="hero-note">
+    Travel More
+    <br/>
+    Worry Less
+   </div>
+  </section>
+  <!-- TOP DESTINATIONS -->
+  <section class="destinations" id="top-destinations">
+   <div class="section-heading">
+    <span class="section-label">
+     TOP DESTINATIONS
+    </span>
+    <h2>
+     Hidden Gems Around Salone
+    </h2>
+    <p>
+     From tropical beaches to historic cities,
             discover extraordinary places that will leave you inspired.
-        </p>
-
-        <a href="destinations.html" class="outline-btn">
-            View All Destinations →
-        </a>
-
-    </div>
-
-    <div class="destination-grid">
-
-        <article class="destination-card">
-
-            <img src="images/tokeh-beach2.jpg" alt="Tokeh Beach, Sierra Leone">
-           <div class="destination-info">
-            <h3>Tokeh Beach, Sierra Leone</h3>
-            <p>Beautiful Beaches, Relaxation, Adventure</p>
-            </div>
-
-        </article>
-
-
-        <article class="destination-card">
-
-            <img src="images/banana-island.jpg"
-            alt="Banana Island, Sierra Leone">
-            <div class="destination-info">
-            <h3>Banana Island, Sierra Leone</h3>
-            <p>Nature, Island Life, Adventure</p>
-            </div>
-        </article>
-
-
-        <article class="destination-card">
-            <img src="images/river-number-two.jpg"
-            alt="River Number Two Beach">
-            <div class="destination-info">
-            <h3>River Number Two Beach</h3>
-            <p>Beaches, Nature, Relaxation</p>
-            </div>
-        </article>
-
-
-       <article class="destination-card">
-            <img src="images/tacugama.jpg"
-            alt="Tacugama Chimpanzee Sanctuary">
-            <div class="destination-info">
-            <h3>Tacugama Sanctuary</h3>
-            <p>Wildlife, Nature, Adventure</p>
-            </div>
-        </article>
-
-    </div>
-
-</section>
-
-
-<!-- PLAN YOUR TRIP -->
-
-<section class="trip-section">
-
-    <div class="section-heading">
-
-        <span class="section-label">PLAN YOUR TRIP</span>
-
-        <h2>Take the Trip</h2>
-
-        <h3>You've Always Dreamed Of</h3>
-
-        <p>
-            Whether you're seeking adventure, relaxation,
+    </p>
+    <a class="outline-btn" href="destinations.html">
+     View All Destinations →
+    </a>
+   </div>
+   <div class="destination-grid">
+    <a class="destination-card" href="tour-details.html?id=tokeh-beach">
+     <img alt="Tokeh Beach, Sierra Leone" loading="lazy" src="images/tokeh-beach2.jpg"/>
+     <div class="destination-info">
+      <h3>
+       Tokeh Beach, Sierra Leone
+      </h3>
+      <p>
+       Beautiful Beaches, Relaxation, Adventure
+      </p>
+     </div>
+    </a>
+    <a class="destination-card" href="tour-details.html?id=banana-island">
+     <img alt="Banana Island, Sierra Leone" loading="lazy" src="images/banana-island.jpg"/>
+     <div class="destination-info">
+      <h3>
+       Banana Island, Sierra Leone
+      </h3>
+      <p>
+       Nature, Island Life, Adventure
+      </p>
+     </div>
+    </a>
+    <a class="destination-card" href="tour-details.html?id=river-number-two">
+     <img alt="River Number Two Beach" loading="lazy" src="images/river-number-two.jpg"/>
+     <div class="destination-info">
+      <h3>
+       River Number Two Beach
+      </h3>
+      <p>
+       Beaches, Nature, Relaxation
+      </p>
+     </div>
+    </a>
+    <a class="destination-card" href="tour-details.html?id=tacugama">
+     <img alt="Tacugama Chimpanzee Sanctuary" loading="lazy" src="images/tacugama.jpg"/>
+     <div class="destination-info">
+      <h3>
+       Tacugama Sanctuary
+      </h3>
+      <p>
+       Wildlife, Nature, Adventure
+      </p>
+     </div>
+    </a>
+   </div>
+  </section>
+  <!-- PLAN YOUR TRIP -->
+  <section class="trip-section">
+   <div class="section-heading">
+    <span class="section-label">
+     PLAN YOUR TRIP
+    </span>
+    <h2>
+     Take the Trip
+    </h2>
+    <h3>
+     You've Always Dreamed Of
+    </h3>
+    <p>
+     Whether you're seeking adventure, relaxation,
             or cultural experiences, we have the perfect
             journey for you.
-        </p>
-
-    </div>
-
-
-    <div class="trip-grid">
-
-        <article class="trip-card">
-
-           <img src="images/mambo-waterfall.jpg" alt="Mambo Waterfall, Sierra Leone">
-     
-            <div class="trip-info">
-                <h3>ADVENTURE</h3>
-                <p>Thrilling journeys for adrenaline seekers.</p>
-                <a href="packages.html">Choose Adventure →</a>
-            </div>
-
-        </article>
-
-
-        <article class="trip-card">
-
-          <img src="images/mozza.jpg" alt="Mozza Beach Resort, York, Sierra Leone">
-     
-            <div class="trip-info">
-                <h3>RELAXATION</h3>
-                <p>Beach escapes and peaceful getaways.</p>
-                <a href="packages.html">Choose Relaxation →</a>
-            </div>
-
-        </article>
-
-
-        <article class="trip-card">
-
-           <img src="images/bunce-island.jpg" alt="Bunce Island, Sierra Leone">
-     
-            <div class="trip-info">
-                <h3>CULTURE</h3>
-                <p>Immerse yourself in local traditions and heritage.</p>
-                <a href="packages.html">Choose Culture →</a>
-            </div>
-
-        </article>
-
-    </div>
-
-</section>
-
-
-<!-- NEWSLETTER -->
-
-<section class="newsletter">
-
-    <div class="newsletter-title">
-        <h2>Get More Travel Inspiration</h2>
-        <p>Subscribe for exclusive deals, travel tips and more.</p>
-    </div>
-
-    <form id="newsletterForm">
-
-        <input
-            type="email"
-            placeholder="Your email address"
-            required
-        >
-
-        <button type="submit">
-            Join Now →
-        </button>
-
-    </form>
-
-</section>
-
-
-<!-- WHY CHOOSE US -->
-
-<section class="benefits">
-
-    <div class="benefit">
-        <span>✈</span>
-        <h3>TRUSTED TRIPS</h3>
-        <p>Safe, secure and reliable travel.</p>
-    </div>
-
-    <div class="benefit">
-        <span>◇</span>
-        <h3>BEST PRICE</h3>
-        <p>Great value for your money.</p>
-    </div>
-
-    <div class="benefit">
-        <span>◎</span>
-        <h3>EXPERT GUIDES</h3>
-        <p>Local experts, real experiences.</p>
-    </div>
-
-    <div class="benefit">
-        <span>♧</span>
-        <h3>24/7 SUPPORT</h3>
-        <p>We're here whenever you need us.</p>
-    </div>
-
-    <div class="benefit">
-        <span>♻</span>
-        <h3>SUSTAINABLE TRAVEL</h3>
-        <p>Better for you and the planet.</p>
-    </div>
-
-</section>
-
-
-<!-- FOOTER -->
-
-<footer class="footer">
-
-    <div class="footer-grid">
-
-        <div class="footer-brand">
-
-            <a href="index.html" class="logo">
-                <span class="logo-symbol">▲</span>
-
-                <div>
-                    <h2>Wanderly</h2>
-                    <small>TRAVEL & TOURS</small>
-                </div>
-            </a>
-
-            <p>
-                Discover the beauty of Sierra Leone
+    </p>
+   </div>
+   <div class="trip-grid">
+    <article class="trip-card">
+     <img alt="Mambo Waterfall, Sierra Leone" loading="lazy" src="images/mambo-waterfall.jpg"/>
+     <div class="trip-info">
+      <h3>
+       ADVENTURE
+      </h3>
+      <p>
+       Thrilling journeys for adrenaline seekers.
+      </p>
+      <a href="tour-details.html?id=mambo-waterfall">
+       Choose Adventure →
+      </a>
+     </div>
+    </article>
+    <article class="trip-card">
+     <img alt="Mozza Beach Resort, York, Sierra Leone" loading="lazy" src="images/mozza.jpg"/>
+     <div class="trip-info">
+      <h3>
+       RELAXATION
+      </h3>
+      <p>
+       Beach escapes and peaceful getaways.
+      </p>
+      <a href="tour-details.html?id=mozza">
+       Choose Relaxation →
+      </a>
+     </div>
+    </article>
+    <article class="trip-card">
+     <img alt="Bunce Island, Sierra Leone" loading="lazy" src="images/bunce-island.jpg"/>
+     <div class="trip-info">
+      <h3>
+       CULTURE
+      </h3>
+      <p>
+       Immerse yourself in local traditions and heritage.
+      </p>
+      <a href="tour-details.html?id=bunce-island">
+       Choose Culture →
+      </a>
+     </div>
+    </article>
+   </div>
+  </section>
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+   <div class="newsletter-title">
+    <h2>
+     Get More Travel Inspiration
+    </h2>
+    <p>
+     Subscribe for exclusive deals, travel tips and more.
+    </p>
+   </div>
+   <form id="newsletterForm">
+    <input aria-label="Your email address" placeholder="Your email address" required="" type="email"/>
+    <button type="submit">
+     Join Now →
+    </button>
+   </form>
+  </section>
+  <!-- WHY CHOOSE US -->
+  <section class="benefits">
+   <div class="benefit">
+    <span>
+     ✈
+    </span>
+    <h3>
+     TRUSTED TRIPS
+    </h3>
+    <p>
+     Safe, secure and reliable travel.
+    </p>
+   </div>
+   <div class="benefit">
+    <span>
+     ◇
+    </span>
+    <h3>
+     BEST PRICE
+    </h3>
+    <p>
+     Great value for your money.
+    </p>
+   </div>
+   <div class="benefit">
+    <span>
+     ◎
+    </span>
+    <h3>
+     EXPERT GUIDES
+    </h3>
+    <p>
+     Local experts, real experiences.
+    </p>
+   </div>
+   <div class="benefit">
+    <span>
+     ♧
+    </span>
+    <h3>
+     24/7 SUPPORT
+    </h3>
+    <p>
+     We're here whenever you need us.
+    </p>
+   </div>
+   <div class="benefit">
+    <span>
+     ♻
+    </span>
+    <h3>
+     SUSTAINABLE TRAVEL
+    </h3>
+    <p>
+     Better for you and the planet.
+    </p>
+   </div>
+  </section>
+  <!-- FOOTER -->
+  <footer class="footer">
+   <div class="footer-grid">
+    <div class="footer-brand">
+     <a class="logo" href="index.html">
+      <span class="logo-symbol">
+       ▲
+      </span>
+      <div>
+       <h2>
+        Wanderly
+       </h2>
+       <small>
+        TRAVEL &amp; TOURS
+       </small>
+      </div>
+     </a>
+     <p>
+      Discover the beauty of Sierra Leone
                 and create unforgettable memories with us.
-            </p>
-
-        </div>
-
-
-        <div class="footer-column">
-
-            <h3>Quick Links</h3>
-
-            <a href="index.html">Home</a>
-            <a href="destinations.html">Destinations</a>
-            <a href="about.html">About Us</a>
-            <a href="packages.html">Tour & Packages</a>
-            <a href="booking.html">Booking</a>
-            <a href="contact.html">Contact</a>
-
-        </div>
-
-
-        <div class="footer-column">
-
-            <h3>Popular Destinations</h3>
-
-            <a href="destinations.html">Tokeh Beach</a>
-            <a href="destinations.html">Banana Island</a>
-            <a href="destinations.html">River Number Two Beach</a>
-            <a href="destinations.html">Bunce Island</a>
-            <a href="destinations.html">Tacugama Sanctuary</a>
-
-        </div>
-
-
-        <div class="footer-column">
-
-            <h3>Contact Us</h3>
-
-            <p>+232 XXX XXX</p>
-            <p>hello@wanderly.com</p>
-            <p>Freetown, Sierra Leone</p>
-
-            <a href="booking.html" class="footer-btn">
-                Plan Your Trip →
-            </a>
-
-        </div>
-
+     </p>
     </div>
-
-    <div class="copyright">
-        © 2026 Wanderly. All rights reserved.
+    <div class="footer-column">
+     <h3>
+      Quick Links
+     </h3>
+     <a href="index.html">
+      Home
+     </a>
+     <a href="destinations.html">
+      Destinations
+     </a>
+     <a href="about.html">
+      About Us
+     </a>
+     <a href="packages.html">
+      Tour &amp; Packages
+     </a>
+     <a href="booking.html">
+      Booking
+     </a>
+     <a href="contact.html">
+      Contact
+     </a>
     </div>
-
-</footer>
-
-
-<script src="js/index.js"></script>
-
-</body>
+    <div class="footer-column">
+     <h3>
+      Popular Destinations
+     </h3>
+     <a href="tour-details.html?id=tokeh-beach">
+      Tokeh Beach
+     </a>
+     <a href="tour-details.html?id=banana-island">
+      Banana Island
+     </a>
+     <a href="tour-details.html?id=river-number-two">
+      River Number Two Beach
+     </a>
+     <a href="tour-details.html?id=bunce-island">
+      Bunce Island
+     </a>
+     <a href="tour-details.html?id=tacugama">
+      Tacugama Sanctuary
+     </a>
+    </div>
+    <div class="footer-column">
+     <h3>
+      Contact Us
+     </h3>
+     <p>
+      +232 XXX XXX
+     </p>
+     <p>
+      hello@wanderly.com
+     </p>
+     <p>
+      Freetown, Sierra Leone
+     </p>
+     <a class="footer-btn" href="booking.html">
+      Plan Your Trip →
+     </a>
+    </div>
+   </div>
+   <div class="copyright">
+    © 2026 Wanderly. All rights reserved.
+   </div>
+  </footer>
+  <script src="js/index.js">
+  </script>
+ </body>
 </html>
