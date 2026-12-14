@@ -1,0 +1,625 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Dancing+Script:wght@600;700&display=swap');
+
+
+/* =========================
+   GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #FAF9F1;
+    color: #07383A;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar {
+    height: 95px;
+    background: #003638;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+}
+
+.logo-symbol {
+    color: #A5E85C;
+    font-size: 38px;
+}
+
+.logo h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+}
+
+.logo small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-top: 3px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #A5E85C;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.search-btn {
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 29px;
+    cursor: pointer;
+}
+
+.menu-btn {
+    display: none;
+}
+
+.plan-btn {
+    background: #A5E85C;
+    color: #003638;
+    padding: 16px 28px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* =========================
+   DESTINATIONS HERO
+========================= */
+
+.destinations-hero {
+    height: 390px;
+
+    background:
+        linear-gradient(
+            rgba(0, 37, 38, 0.55),
+            rgba(0, 37, 38, 0.55)
+        ),
+        url("../images/tokeh-beach.jpg") center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.dest-hero-content {
+    max-width: 650px;
+}
+
+.dest-hero-content span {
+    color: #A5E85C;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.dest-hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    color: white;
+    font-size: 49px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.dest-hero-content h1 em {
+    display: block;
+    color: #A5E85C;
+    font-family: 'Dancing Script', cursive;
+    font-size: 52px;
+}
+
+.dest-hero-content p {
+    color: white;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 520px;
+}
+
+
+/* =========================
+   BREADCRUMB
+========================= */
+
+.breadcrumb {
+    padding: 12px 10%;
+    font-size: 12px;
+    color: #777;
+    background: #FFFFFF;
+}
+
+.breadcrumb a {
+    color: #397D52;
+}
+
+.breadcrumb span {
+    margin: 0 7px;
+}
+
+
+/* =========================
+   DESTINATIONS SECTION
+========================= */
+
+.destinations-section {
+    padding: 45px 6% 25px;
+    background: #FAF9F1;
+}
+
+.destinations-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.destinations-heading span {
+    color: #397D52;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.destinations-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: #07383A;
+    margin: 10px 0;
+}
+
+.destinations-heading p {
+    color: #666;
+    font-size: 13px;
+}
+
+
+/* =========================
+   FILTER BUTTONS
+========================= */
+
+.destination-filters {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 30px 0 35px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 11px 22px;
+    border: 1px solid #D8E0D5;
+    background: transparent;
+    color: #07383A;
+    border-radius: 25px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #A5E85C;
+    color: #07383A;
+    border-color: #A5E85C;
+}
+
+
+/* =========================
+   DESTINATION GRID
+========================= */
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.destination-card {
+    position: relative;
+    height: 245px;
+    overflow: hidden;
+    border-radius: 9px;
+    cursor: pointer;
+    background: #003638;
+    transition: transform 0.3s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.destination-card:hover img {
+    transform: scale(1.07);
+}
+
+.destination-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        transparent 35%,
+        rgba(0, 35, 37, 0.95) 100%
+    );
+}
+
+.destination-card-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 18px;
+    z-index: 2;
+    color: white;
+}
+
+.destination-card-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.destination-card-info span {
+    color: #A5E85C;
+    font-size: 10px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.destination-card-info p {
+    color: #E5E5E5;
+    font-size: 10px;
+}
+
+
+/* =========================
+   TRAVEL CATEGORIES
+========================= */
+
+.escape-section {
+    background: #FFFFFF;
+    padding: 30px 7% 65px;
+}
+
+.escape-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.escape-heading span {
+    font-size: 10px;
+    color: #397D52;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.escape-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #07383A;
+    margin-top: 10px;
+}
+
+.escape-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.escape-card {
+    height: 250px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 7px;
+}
+
+.escape-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.escape-card:hover img {
+    transform: scale(1.06);
+}
+
+.escape-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        transparent,
+        rgba(0, 37, 38, 0.9)
+    );
+}
+
+.escape-card-content {
+    position: absolute;
+    bottom: 22px;
+    left: 22px;
+    z-index: 2;
+    color: white;
+}
+
+.escape-card-content h3 {
+    color: #A5E85C;
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+.escape-card-content p {
+    font-size: 11px;
+}
+
+
+/* =========================
+   CALL TO ACTION
+========================= */
+
+.destination-cta {
+    background: #003638;
+    padding: 65px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.destination-cta span {
+    color: #A5E85C;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+.destination-cta h2 {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    margin: 12px 0 8px;
+}
+
+.destination-cta p {
+    color: #D5E5E3;
+    font-size: 12px;
+}
+
+.destination-cta > a {
+    background: #A5E85C;
+    color: #003638;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background: #012D35;
+    color: white;
+    padding: 50px 5% 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+    gap: 40px;
+    padding-bottom: 35px;
+}
+
+.footer-brand .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+}
+
+.footer-brand .logo-symbol {
+    color: #A5E85C;
+    font-size: 38px;
+}
+
+.footer-brand .logo h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+}
+
+.footer-brand .logo small {
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-top: 3px;
+}
+
+.footer-brand p {
+    max-width: 260px;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 18px;
+}
+
+.footer-column h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.footer-column a,
+.footer-column p {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 12px;
+    color: white;
+    text-decoration: none;
+}
+
+.footer-column a:hover {
+    color: #A5E85C;
+}
+
+.footer-btn {
+    display: inline-block !important;
+    background: #A5E85C;
+    color: #003638 !important;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 20px;
+    text-align: center;
+    font-size: 12px;
+}
+
+
+/* =========================
+   RESPONSIVE LAYOUT
+========================= */
+
+@media (max-width: 1100px) {
+
+    .navbar {
+        padding: 0 3%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .destination-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+@media (max-width: 850px) {
+
+    .navbar {
+        height: auto;
+        min-height: 80px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-links.show {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        padding: 25px;
+        background: #003638;
+    }
+
+    .menu-btn {
+        display: block;
+        border: none;
+        background: transparent;
+        color: white;
+        font-size: 24px;
+        cursor: pointer;
+    }
+
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .escape-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .destinations-hero {
+        height: 330px;
+    }
+
+    .dest-hero-content h1 {
+        font-size: 34px;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-card {
+        height: 270px;
+    }
+
+    .destination-cta {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

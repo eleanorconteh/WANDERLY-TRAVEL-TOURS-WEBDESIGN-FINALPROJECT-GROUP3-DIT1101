@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Destinations | Wanderly Travel & Tours</title>
+
+    <link rel="stylesheet" href="css/destinations.css">
+</head>
+
+<body>
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        <span class="logo-symbol">▲</span>
+
+        <div>
+            <h2>Wanderly</h2>
+            <small>TRAVEL & TOURS</small>
+        </div>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="destinations.html" class="active">Destinations</a>
+        <a href="about.html">About</a>
+        <a href="packages.html">Tour & Packages</a>
+        <a href="tour-details.html">Tour Details</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+
+        <button class="search-btn" type="button" aria-label="Search">
+            ⌕
+        </button>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+            ☰
+        </button>
+
+        <a href="booking.html" class="plan-btn">
+            Plan Your Trip →
+        </a>
+
+    </div>
+
+</header>
+
+
+<!-- =========================
+     DESTINATIONS HERO
+========================= -->
+
+<section class="destinations-hero">
+
+    <div class="dest-hero-content">
+
+        <span>DESTINATIONS</span>
+
+        <h1>
+            Explore Amazing
+            <em>Destinations</em>
+        </h1>
+
+        <p>
+            From pristine beaches to beautiful natural landscapes,
+            discover the amazing places Sierra Leone has to offer.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     DESTINATION GALLERY
+========================= -->
+
+<section class="destinations-section">
+
+    <div class="destinations-heading">
+
+        <span>EXPLORE SIERRA LEONE</span>
+
+        <h2>Find Your Next Escape</h2>
+
+        <p>
+            Explore beautiful places, discover new experiences
+            and find your perfect destination.
+        </p>
+
+    </div>
+
+
+    <!-- CATEGORY FILTERS -->
+
+    <div class="destination-filters">
+
+        <button class="filter-btn active" data-filter="all">
+            All Destinations
+        </button>
+
+        <button class="filter-btn" data-filter="beach">
+            Beaches
+        </button>
+
+        <button class="filter-btn" data-filter="island">
+            Islands
+        </button>
+
+        <button class="filter-btn" data-filter="nature">
+            Nature
+        </button>
+
+        <button class="filter-btn" data-filter="culture">
+            Culture
+        </button>
+
+    </div>
+
+
+    <!-- DESTINATION CARDS -->
+
+    <div class="destination-grid" id="destinationGrid">
+
+        <article class="destination-card" data-category="beach">
+            <img src="images/tokeh-beach.jpg" alt="Tokeh Beach">
+            <div class="destination-card-info">
+                <h3>Tokeh Beach</h3>
+                <span>★ Sierra Leone</span>
+                <p>Beach · Relaxation</p>
+            </div>
+        </article>
+
+
+        <article class="destination-card" data-category="culture">
+            <img src="images/bunce-island.jpg" alt="Bunce Island">
+            <div class="destination-card-info">
+                <h3>Bunce Island</h3>
+                <span>★ Sierra Leone</span>
+                <p>History · Heritage</p>
+            </div>
+        </article>
+
+
+        <article class="destination-card" data-category="nature">
+            <img src="images/tacugama.jpg" alt="Tacugama Sanctuary">
+            <div class="destination-card-info">
+                <h3>Tacugama Sanctuary</h3>
+                <span>★ Sierra Leone</span>
+                <p>Wildlife · Nature</p>
+            </div>
+        </article>
+
+
+        <article class="destination-card" data-category="beach">
+            <img src="images/river-number-two.jpg" alt="River Number Two Beach">
+            <div class="destination-card-info">
+                <h3>River Number Two Beach</h3>
+                <span>★ Sierra Leone</span>
+                <p>Beach · Relaxation</p>
+            </div>
+        </article>
+
+
+        <article class="destination-card" data-category="island">
+            <img src="images/banana-island.jpg" alt="Banana Island">
+            <div class="destination-card-info">
+                <h3>Banana Island</h3>
+                <span>★ Sierra Leone</span>
+                <p>Island · Adventure</p>
+            </div>
+        </article>
+
+
+        <article class="destination-card" data-category="beach">
+            <img src="images/mozza.jpg" alt="Mozza Beach Resort">
+            <div class="destination-card-info">
+                <h3>Mozza Beach Resort</h3>
+                <span>★ York, Sierra Leone</span>
+                <p>Beach · Relaxation</p>
+            </div>
+        </article>
+
+
+        <article class="destination-card" data-category="nature">
+            <img src="images/mambo-waterfall.jpg" alt="Mambo Waterfall">
+            <div class="destination-card-info">
+                <h3>Mambo Waterfall</h3>
+                <span>★ Sierra Leone</span>
+                <p>Nature · Adventure</p>
+            </div>
+        </article>
+
+
+        <article class="destination-card" data-category="beach">
+            <img src="images/bureh-beach.jpg" alt="Bureh Beach">
+            <div class="destination-card-info">
+                <h3>Bureh Beach</h3>
+                <span>★ Sierra Leone</span>
+                <p>Beach · Surfing</p>
+            </div>
+        </article>
+
+
+        <article class="destination-card" data-category="island">
+            <img src="images/tiwia-island.jpg" alt="Tiwai Island">
+            <div class="destination-card-info">
+                <h3>Tiwai Island</h3>
+                <span>★ Sierra Leone</span>
+                <p>Wildlife · Island</p>
+            </div>
+        </article>
+
+
+        <article class="destination-card" data-category="nature">
+            <img src="images/Gola-Rainforest.jpg" alt="Gola Rainforest">
+            <div class="destination-card-info">
+                <h3>Gola Rainforest</h3>
+                <span>★ Sierra Leone</span>
+                <p>Nature · Wildlife</p>
+            </div>
+        </article>
+
+
+        <article class="destination-card" data-category="beach">
+            <img src="images/lakaka-beach.jpg" alt="Lakka Beach">
+            <div class="destination-card-info">
+                <h3>Lakka Beach</h3>
+                <span>★ Sierra Leone</span>
+                <p>Beach · Relaxation</p>
+            </div>
+        </article>
+
+
+        <article class="destination-card" data-category="beach">
+            <img src="images/aberdeen-beach.jpg" alt="Aberdeen Beach">
+            <div class="destination-card-info">
+                <h3>Aberdeen Beach</h3>
+                <span>★ Freetown, Sierra Leone</span>
+                <p>Beach · Relaxation</p>
+            </div>
+        </article>
+
+
+        <article class="destination-card" data-category="beach">
+            <img src="images/estuary-resort.jpg" alt="Estuary Resort">
+            <div class="destination-card-info">
+                <h3>Estuary Resort</h3>
+                <span>★ Sierra Leone</span>
+                <p>Beach · Nature</p>
+            </div>
+        </article>
+
+
+        <article class="destination-card" data-category="nature">
+            <img src="images/leicester-peak.jpg" alt="Leicester Peak">
+            <div class="destination-card-info">
+                <h3>Leicester Peak</h3>
+                <span>★ Sierra Leone</span>
+                <p>Nature · Adventure</p>
+            </div>
+        </article>
+
+
+        <article class="destination-card" data-category="nature">
+            <img src="images/outamba-park.jpg" alt="Outamba Kilimi National Park">
+            <div class="destination-card-info">
+                <h3>Outamba-Kilimi Park</h3>
+                <span>★ Sierra Leone</span>
+                <p>Wildlife · Nature</p>
+            </div>
+        </article>
+
+
+        <article class="destination-card" data-category="island">
+            <img src="images/bonthe - island.jpg" alt="Bonthe Island">
+            <div class="destination-card-info">
+                <h3>Bonthe Island</h3>
+                <span>★ Sierra Leone</span>
+                <p>Island · Culture</p>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     TRAVEL CATEGORIES
+========================= -->
+
+<section class="escape-section">
+
+    <div class="escape-heading">
+
+        <span>TRAVEL YOUR WAY</span>
+
+        <h2>What Kind of Escape Calls to You?</h2>
+
+    </div>
+
+
+    <div class="escape-grid">
+
+        <article class="escape-card">
+            <img src="images/tokeh-beach.jpg" alt="Beach Escapes">
+
+            <div class="escape-card-content">
+                <h3>BEACH ESCAPES</h3>
+                <p>Sunlit shores, island hideaways and clear blue waters.</p>
+            </div>
+        </article>
+
+
+        <article class="escape-card">
+            <img src="images/tacugama.jpg" alt="Nature and Wildlife">
+
+            <div class="escape-card-content">
+                <h3>NATURE & WILDLIFE</h3>
+                <p>Explore beautiful landscapes and discover wildlife.</p>
+            </div>
+        </article>
+
+
+        <article class="escape-card">
+            <img src="images/bunce-island.jpg" alt="Culture and Heritage">
+
+            <div class="escape-card-content">
+                <h3>CULTURE & HERITAGE</h3>
+                <p>Discover the history, traditions and heritage of Sierra Leone.</p>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CALL TO ACTION
+========================= -->
+
+<section class="destination-cta">
+
+    <div>
+        <span>YOUR NEXT ADVENTURE STARTS HERE</span>
+
+        <h2>Let's Find a Place You'll Never Forget.</h2>
+
+        <p>
+            Tell us what inspires you, and we'll help you discover Sierra Leone.
+        </p>
+    </div>
+
+    <a href="booking.html">
+        Plan Your Trip →
+    </a>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer class="footer">
+
+    <div class="footer-grid">
+
+        <div class="footer-brand">
+
+            <a href="index.html" class="logo">
+                <span class="logo-symbol">▲</span>
+
+                <div>
+                    <h2>Wanderly</h2>
+                    <small>TRAVEL & TOURS</small>
+                </div>
+            </a>
+
+            <p>
+                Discover the beauty of Sierra Leone
+                and create unforgettable memories with us.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="about.html">About Us</a>
+            <a href="packages.html">Tour & Packages</a>
+            <a href="booking.html">Booking</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Popular Destinations</h3>
+
+            <a href="destinations.html">Tokeh Beach</a>
+            <a href="destinations.html">Banana Island</a>
+            <a href="destinations.html">River Number Two Beach</a>
+            <a href="destinations.html">Bunce Island</a>
+            <a href="destinations.html">Tacugama Sanctuary</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Contact Us</h3>
+
+            <p>+232 XXX XXX</p>
+            <p>hello@wanderly.com</p>
+            <p>Freetown, Sierra Leone</p>
+
+            <a href="booking.html" class="footer-btn">
+                Plan Your Trip →
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 Wanderly. All rights reserved.
+    </div>
+
+</footer>
+
+
+<!-- DESTINATION FILTER FUNCTION -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const destinationCards = document.querySelectorAll(".destination-card");
+
+    filterButtons.forEach(button => {
+
+        button.addEventListener("click", function () {
+
+            filterButtons.forEach(btn => {
+                btn.classList.remove("active");
+            });
+
+            this.classList.add("active");
+
+            const selectedCategory = this.dataset.filter;
+
+            destinationCards.forEach(card => {
+
+                const cardCategory = card.dataset.category;
+
+                if (
+                    selectedCategory === "all" ||
+                    selectedCategory === cardCategory
+                ) {
+                    card.style.display = "block";
+                } else {
+                    card.style.display = "none";
+                }
+
+            });
+
+        });
+
+    });
+
+});
+
+</script>
+
+
+<script src="js/index.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,585 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Dancing+Script:wght@600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #07383A;
+    background: #FAF9F1;
+}
+
+/* NAVIGATION */
+.navbar {
+    height: 75px;
+    background: #003638;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+}
+
+.logo-icon {
+    color: #A5E85C;
+    font-size: 38px;
+}
+
+.logo strong {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+}
+
+.logo small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-top: 3px;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navbar nav a.active,
+.navbar nav a:hover {
+    color: #A5E85C;
+}
+
+.nav-button {
+    background: #A5E85C;
+    color: #003638;
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+/* ABOUT HERO */
+.about-hero {
+    height: 380px;
+    background:
+        linear-gradient(rgba(0, 38, 39, 0.55),
+        rgba(0, 38, 39, 0.55)),
+        url('../images/tokeh-beach.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.hero-content span {
+    color: #A5E85C;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero-content h1 {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero-content h1 em {
+    color: #A5E85C;
+    font-family: 'Dancing Script', cursive;
+}
+
+.hero-content p {
+    color: white;
+    font-size: 15px;
+    line-height: 1.6;
+}
+/* WHO WE ARE SECTION */
+.who-we-are {
+    padding: 75px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+    background: #FAF9F1;
+}
+
+.who-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.section-label {
+    color: #397D52;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.who-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin: 12px 0;
+    color: #07383A;
+}
+
+.who-description {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.mission-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.mission-item p {
+    font-size: 11px;
+    line-height: 1.6;
+    color: #555;
+}
+/* STATISTICS SECTION */
+.stats-section {
+    background: #003638;
+    padding: 30px 8%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+    color: white;
+}
+
+.stat-item {
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 5px 15px;
+}
+
+.stat-item:last-child {
+    border-right: none;
+}
+
+.stat-icon {
+    display: block;
+    color: #A5E85C;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.stat-item h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 4px;
+}
+
+.stat-item p {
+    font-size: 11px;
+    color: #E5E5E5;
+}
+/* WHY TRAVEL WITH US */
+.why-travel {
+    background: #FAF9F1;
+    padding: 45px 8% 30px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.section-heading span {
+    width: 45px;
+    height: 1px;
+    background: #397D52;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: #07383A;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.benefit-item {
+    padding: 5px 15px;
+    border-right: 1px solid #E5E5E0;
+}
+
+.benefit-item:last-child {
+    border-right: none;
+}
+
+.benefit-icon {
+    color: #397D52;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.benefit-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #07383A;
+}
+
+.benefit-item p {
+    font-size: 11px;
+    line-height: 1.6;
+    color: #555;
+}
+/* OUR JOURNEY SECTION */
+.journey-section {
+    background: #FAF9F1;
+    padding: 30px 10% 45px;
+}
+
+.journey-heading {
+    margin-bottom: 32px;
+}
+
+.journey-label {
+    display: block;
+    color: #47785e;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.journey-heading h2 {
+    color: #073b3b;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 5px;
+}
+
+.journey-heading p {
+    color: #666;
+    font-size: 11px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.journey-timeline {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.journey-item {
+    position: relative;
+    border-top: 1px solid #d7d9cd;
+    padding-top: 25px;
+}
+
+.journey-number {
+    position: absolute;
+    top: -12px;
+    left: 0;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #A5E85C;
+    color: #073b3b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.journey-item h3 {
+    color: #073b3b;
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+.journey-item p {
+    color: #666;
+    font-size: 10px;
+    line-height: 1.5;
+    margin: 0;
+}
+/* THE WANDERLY PROMISE */
+
+.promise-section {
+    background: #FFFFFF;
+    padding: 24px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.promise-image img {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.promise-content {
+    max-width: 520px;
+}
+
+.promise-content .section-label {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.promise-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    line-height: 1.2;
+    color: #07383A;
+    margin: 0 0 5px;
+}
+
+.promise-content p {
+    font-size: 11px;
+    line-height: 1.4;
+    color: #555;
+    margin-bottom: 14px;
+}
+
+.promise-benefits {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    font-size: 10px;
+    color: #07383A;
+    font-weight: 600;
+}
+/* START YOUR WANDERLY STORY */
+.story-cta {
+    background: #07383A;
+    padding: 55px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.story-cta-content span {
+    display: block;
+    color: #A8E85A;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.story-cta-content h2 {
+    font-family: 'Playfair Display', serif;
+    color: #FFFFFF;
+    font-size: 26px;
+    margin: 0 0 8px;
+}
+
+.story-cta-content p {
+    color: #D5E5E3;
+    font-size: 11px;
+    margin: 0;
+}
+
+.story-cta-btn {
+    background: #A8E85A;
+    color: #07383A;
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.story-cta-btn:hover {
+    background: #FFFFFF;
+}
+/* FOOTER — MATCH HOME PAGE */
+
+.footer {
+    background: #012D35;
+    color: white;
+    padding: 50px 5% 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+    gap: 40px;
+    padding-bottom: 35px;
+}
+
+/* BRAND */
+.footer-brand .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+}
+
+.footer-brand .logo-symbol {
+    color: #A5E85C;
+    font-size: 38px;
+}
+
+.footer-brand .logo h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin: 0;
+}
+
+.footer-brand .logo small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-top: 3px;
+}
+
+.footer-brand p {
+    max-width: 260px;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 18px;
+}
+
+/* COLUMNS */
+.footer-column h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.footer-column a,
+.footer-column p {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 12px;
+    color: white;
+    text-decoration: none;
+}
+
+.footer-column a:hover {
+    color: #A5E85C;
+}
+
+/* BUTTON */
+.footer-btn {
+    display: inline-block !important;
+    background: #A5E85C;
+    color: #003638 !important;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* COPYRIGHT */
+.copyright {
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 20px;
+    text-align: center;
+    font-size: 12px;
+}
+/* STICKY NAVIGATION */
+.navbar {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* NAVIGATION SEARCH ICON */
+.nav-search {
+    width: 20px;
+    height: 20px;
+    position: relative;
+    display: block;
+    flex-shrink: 0;
+    transform: translateX(45px);
+}
+
+.nav-search::before {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border: 2px solid white;
+    border-radius: 50%;
+    top: 2px;
+    left: 2px;
+}
+
+.nav-search::after {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 2px;
+    background: white;
+    left: -3px;
+    bottom: 8px;
+    transform: rotate(-45deg);
+    transform-origin: right center;
+}
+.search-dialog {
+    width: 500px;
+    max-width: 90%;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.search-input-row input {
+    height: 45px;
+}
+
+.search-close {
+    width: 42px;
+    font-size: 20px;
+}
