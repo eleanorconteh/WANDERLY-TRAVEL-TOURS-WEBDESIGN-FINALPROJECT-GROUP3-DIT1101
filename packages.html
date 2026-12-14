@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour & Packages | Wanderly Travel & Tours</title>
+
+    <link rel="stylesheet" href="css/packages.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        <span class="logo-icon">▲</span>
+        <span>
+            <strong>Wanderly</strong>
+            <small>TRAVEL & TOURS</small>
+        </span>
+    </a>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="destination.html">Destinations</a>
+        <a href="about.html">About</a>
+        <a href="packages.html" class="active">Tour & Packages</a>
+        <a href="tour-details.html">Tour Details</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+        <button class="search-icon" id="searchToggle" aria-label="Open search">⌕</button>
+        <a href="booking.html" class="nav-button">Plan Your Trip →</a>
+    </div>
+
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="packages-hero">
+
+    <div class="hero-content">
+        <span>EXPLORE OUR PACKAGES</span>
+
+        <h1>
+            Exceptional
+            <em>Tour Packages</em>
+        </h1>
+
+        <p>
+            Curated travel experiences to explore Sierra Leone's
+            beautiful beaches, natural landscapes and rich heritage.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+    <a href="index.html">Home</a>
+    <span>›</span>
+    <span>Tour & Packages</span>
+</div>
+
+
+<!-- PACKAGES SECTION -->
+<section class="packages-section">
+
+    <div class="package-toolbar">
+
+        <div class="package-search">
+            <span>⌕</span>
+            <input type="text" id="packageSearch"
+                placeholder="Search tours or destinations...">
+            <button id="searchButton">Search</button>
+        </div>
+
+        <div class="package-filters">
+            <button class="filter-btn active" data-filter="all">All Packages</button>
+            <button class="filter-btn" data-filter="adventure">Adventure</button>
+            <button class="filter-btn" data-filter="beach">Beach</button>
+            <button class="filter-btn" data-filter="culture">Culture</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="relaxation">Relaxation</button>
+        </div>
+
+    </div>
+
+
+    <div class="package-grid" id="packageGrid">
+
+        <!-- PACKAGE 1 -->
+        <article class="package-card" data-category="culture">
+            <div class="package-image">
+                <img src="images/tokeh-beach.jpg" alt="Freetown and coastal scenery">
+                <span class="package-tag">Popular</span>
+            </div>
+
+            <div class="package-info">
+                <h3>Discover Freetown</h3>
+                <p class="package-duration">◷ 3 Days / 2 Nights</p>
+                <p class="package-location">⌖ Freetown, Museums, Beaches</p>
+
+                <div class="package-bottom">
+                    <strong>From SLE 1,200</strong>
+                    <a href="tour-details.html">→</a>
+                </div>
+            </div>
+        </article>
+
+
+        <!-- PACKAGE 2 -->
+        <article class="package-card" data-category="beach relaxation">
+            <div class="package-image">
+                <img src="images/tokeh-beach2.jpg" alt="Tokeh Beach">
+            </div>
+
+            <div class="package-info">
+                <h3>Beach Escape</h3>
+                <p class="package-duration">◷ 2 Days / 1 Night</p>
+                <p class="package-location">⌖ Tokeh & River Number Two</p>
+
+                <div class="package-bottom">
+                    <strong>From SLE 900</strong>
+                    <a href="tour-details.html">→</a>
+                </div>
+            </div>
+        </article>
+
+
+        <!-- PACKAGE 3 -->
+        <article class="package-card" data-category="culture">
+            <div class="package-image">
+                <img src="images/bunce-island.jpg" alt="Bunce Island">
+            </div>
+
+            <div class="package-info">
+                <h3>Heritage Tour</h3>
+                <p class="package-duration">◷ 3 Days / 2 Nights</p>
+                <p class="package-location">⌖ Bunce Island, Historic Sites</p>
+
+                <div class="package-bottom">
+                    <strong>From SLE 1,500</strong>
+                    <a href="tour-details.html">→</a>
+                </div>
+            </div>
+        </article>
+
+
+        <!-- PACKAGE 4 -->
+        <article class="package-card" data-category="nature adventure">
+            <div class="package-image">
+                <img src="images/mambo-waterfall.jpg" alt="Mambo Waterfall">
+            </div>
+
+            <div class="package-info">
+                <h3>Nature & Adventure</h3>
+                <p class="package-duration">◷ 2 Days / 1 Night</p>
+                <p class="package-location">⌖ Mambo Waterfall, Nature Walk</p>
+
+                <div class="package-bottom">
+                    <strong>From SLE 800</strong>
+                    <a href="tour-details.html">→</a>
+                </div>
+            </div>
+        </article>
+
+
+        <!-- PACKAGE 5 -->
+        <article class="package-card" data-category="adventure beach">
+            <div class="package-image">
+                <img src="images/banana-island.jpg" alt="Banana Island">
+            </div>
+
+            <div class="package-info">
+                <h3>Island Getaway</h3>
+                <p class="package-duration">◷ 4 Days / 3 Nights</p>
+                <p class="package-location">⌖ Banana Island</p>
+
+                <div class="package-bottom">
+                    <strong>From SLE 3,500</strong>
+                    <a href="tour-details.html">→</a>
+                </div>
+            </div>
+        </article>
+
+
+        <!-- PACKAGE 6 -->
+        <article class="package-card" data-category="nature adventure">
+            <div class="package-image">
+                <img src="images/tacugama.jpg" alt="Tacugama Chimpanzee Sanctuary">
+            </div>
+
+            <div class="package-info">
+                <h3>Wildlife Adventure</h3>
+                <p class="package-duration">◷ 2 Days / 1 Night</p>
+                <p class="package-location">⌖ Tacugama Sanctuary</p>
+
+                <div class="package-bottom">
+                    <strong>From SLE 1,300</strong>
+                    <a href="tour-details.html">→</a>
+                </div>
+            </div>
+        </article>
+
+
+        <!-- PACKAGE 7 -->
+        <article class="package-card" data-category="adventure nature">
+            <div class="package-image">
+                <img src="images/river-number-two.jpg" alt="River Number Two Beach">
+            </div>
+
+            <div class="package-info">
+                <h3>River Number Two Escape</h3>
+                <p class="package-duration">◷ 3 Days / 2 Nights</p>
+                <p class="package-location">⌖ River Number Two Beach</p>
+
+                <div class="package-bottom">
+                    <strong>From SLE 2,800</strong>
+                    <a href="tour-details.html">→</a>
+                </div>
+            </div>
+        </article>
+
+
+        <!-- PACKAGE 8 -->
+        <article class="package-card" data-category="relaxation beach">
+            <div class="package-image">
+                <img src="images/mozza.jpg" alt="Mozza Beach Resort">
+            </div>
+
+            <div class="package-info">
+                <h3>Coastal Relaxation</h3>
+                <p class="package-duration">◷ 3 Days / 2 Nights</p>
+                <p class="package-location">⌖ Mozza Beach Resort, York</p>
+
+                <div class="package-bottom">
+                    <strong>From SLE 2,600</strong>
+                    <a href="tour-details.html">→</a>
+                </div>
+            </div>
+        </article>
+
+
+        <!-- PACKAGE 9 -->
+        <article class="package-card" data-category="nature adventure">
+            <div class="package-image">
+                <img src="images/mambo-waterfall.jpg" alt="Sierra Leone natural landscapes">
+            </div>
+
+            <div class="package-info">
+                <h3>Gola Rainforest Explorer</h3>
+                <p class="package-duration">◷ 3 Days / 2 Nights</p>
+                <p class="package-location">⌖ Gola Rainforest</p>
+
+                <div class="package-bottom">
+                    <strong>From SLE 2,200</strong>
+                    <a href="tour-details.html">→</a>
+                </div>
+            </div>
+        </article>
+
+    </div>
+
+    <p class="no-results" id="noResults">No packages found. Try another search.</p>
+
+</section>
+
+
+<!-- BENEFITS -->
+<section class="benefits-section">
+
+    <div class="benefit">
+        <span>✈</span>
+        <h3>Flexible Bookings</h3>
+        <p>Change or reschedule your trip easily.</p>
+    </div>
+
+    <div class="benefit">
+        <span>◇</span>
+        <h3>Best Value</h3>
+        <p>Great experiences at affordable prices.</p>
+    </div>
+
+    <div class="benefit">
+        <span>✧</span>
+        <h3>Local Expertise</h3>
+        <p>Guided by friendly and knowledgeable locals.</p>
+    </div>
+
+    <div class="benefit">
+        <span>◉</span>
+        <h3>24/7 Support</h3>
+        <p>We're here for you before and after your trip.</p>
+    </div>
+
+</section>
+
+
+<!-- DETAILS SECTION -->
+<section class="details-section">
+
+    <span>TRAVEL WITH CONFIDENCE</span>
+    <h2>Every detail, thoughtfully arranged</h2>
+    <p>From the first enquiry to the journey home, we make every step feel easy.</p>
+
+    <div class="details-grid">
+
+        <div class="detail-box">
+            <small>01</small>
+            <h3>Local guides</h3>
+            <p>Friendly people who know the places best.</p>
+        </div>
+
+        <div class="detail-box">
+            <small>02</small>
+            <h3>Clear itineraries</h3>
+            <p>A simple plan with room to explore.</p>
+        </div>
+
+        <div class="detail-box">
+            <small>03</small>
+            <h3>Support throughout</h3>
+            <p>Help before, during and after your trip.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CALL TO ACTION -->
+<section class="package-cta">
+
+    <div>
+        <span>READY WHEN YOU ARE</span>
+        <h2>Let's plan a trip worth remembering.</h2>
+        <p>Tell us what inspires you and we'll help you find the right package.</p>
+    </div>
+
+    <a href="booking.html">Plan Your Trip →</a>
+
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+
+    <span>TRAVELLER STORIES</span>
+    <div class="testimonial-heading">
+        <h2>Good trips. Great memories.</h2>
+        <strong>★★★★★ &nbsp; 4.9/5 average traveller rating</strong>
+    </div>
+
+    <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+            <p>"Everything was thoughtfully arranged. We could simply enjoy Sierra Leone."</p>
+            <strong>AMINATA K. - BEACH ESCAPE</strong>
+        </div>
+
+        <div class="testimonial-card">
+            <p>"Friendly local guides made every stop feel special and meaningful."</p>
+            <strong>MOHAMED T. - HERITAGE TOUR</strong>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-grid">
+
+        <div class="footer-brand">
+            <h2>Wanderly</h2>
+            <p>Explore the beauty of Sierra Leone and create unforgettable memories with us.</p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="destination.html">Destinations</a>
+            <a href="about.html">About Us</a>
+            <a href="packages.html">Tour & Packages</a>
+            <a href="booking.html">Booking</a>
+        </div>
+
+        <div>
+            <h3>Popular Destinations</h3>
+            <a href="destination.html">Freetown</a>
+            <a href="destination.html">Tokeh Beach</a>
+            <a href="destination.html">Bunce Island</a>
+            <a href="destination.html">Banana Island</a>
+        </div>
+
+        <div>
+            <h3>Contact Us</h3>
+            <p>Freetown, Sierra Leone</p>
+            <p>hello@wanderly.com</p>
+            <p>+232 00 000 000</p>
+            <a href="booking.html" class="footer-button">Plan Your Trip →</a>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 Wanderly Travel & Tours. All rights reserved.
+    </div>
+
+</footer>
+
+<script src="js/packages.js"></script>
+
+</body>
+</html>
