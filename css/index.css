@@ -835,3 +835,14 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .homepage-search .search-result div { flex: 1; min-width: 0; }
 .search-arrow { display: grid; place-items: center; width: 30px; height: 30px; flex-shrink: 0; background: var(--green); border-radius: 50%; }
 @media(max-width:600px) { .homepage-search { top: 80px; padding: 18px; max-height: calc(100dvh - 100px); } .navbar .search-btn { display: block; } }
+/* Newsletter feedback */
+.newsletter-subscription { min-width: 0; max-width: 100%; }
+.newsletter-status[hidden] { display: none !important; }
+.newsletter-status { margin-top: 12px; padding: 12px 15px; border-radius: 8px; font-size: 13px; line-height: 1.6; }
+.newsletter-status.success { background: #EDF7E8; color: #28572B; border: 1px solid #B5D8A2; }
+.newsletter-status.error { background: #FFF0F0; color: #A12626; border: 1px solid #F0B4B4; }
+.newsletter-status.loading { background: #F0F5FA; color: #31536D; border: 1px solid #C8D9E8; }
+.newsletter button:disabled { opacity: .65; cursor: not-allowed; transform: none; }
+.newsletter input:disabled { opacity: .75; cursor: wait; }
+.newsletter button { white-space: nowrap; }
+@media(max-width:768px) { .newsletter-subscription, .newsletter-subscription form { width: 100%; } }

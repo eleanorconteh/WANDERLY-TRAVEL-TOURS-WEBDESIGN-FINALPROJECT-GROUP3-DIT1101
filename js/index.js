@@ -1,4 +1,3 @@
-// WANDERLY TRAVEL & TOURS
 
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -13,6 +12,7 @@ document.addEventListener("DOMContentLoaded", function () {
         navLinks.classList.remove("show");
         menuBtn.textContent = "☰";
         menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.setAttribute("aria-label", "Open menu");
     }
 
     if (menuBtn && navLinks) {
@@ -24,6 +24,11 @@ document.addEventListener("DOMContentLoaded", function () {
             menuBtn.textContent = isOpen ? "×" : "☰";
 
             menuBtn.setAttribute("aria-expanded", String(isOpen));
+
+            menuBtn.setAttribute(
+                "aria-label",
+                isOpen ? "Close menu" : "Open menu"
+            );
 
         });
 
@@ -45,28 +50,186 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // NEWSLETTER
+    // NEWSLETTER - FORMSPREE
 
     const newsletterForm = document.getElementById("newsletterForm");
 
     if (newsletterForm) {
 
-        newsletterForm.addEventListener("submit", function (event) {
+        const endpoint = "https://formspree.io/f/maejjoba";
+
+        const email = newsletterForm.querySelector(
+            'input[type="email"]'
+        );
+
+        const button = newsletterForm.querySelector(
+            'button[type="submit"]'
+        );
+
+        let status = document.getElementById("newsletterMessage");
+
+        if (!status) {
+
+            status = document.createElement("div");
+
+            status.id = "newsletterMessage";
+
+            status.setAttribute("role", "status");
+
+            status.setAttribute("aria-live", "polite");
+
+            status.hidden = true;
+
+            newsletterForm.after(status);
+
+        }
+
+        newsletterForm.action = endpoint;
+        newsletterForm.method = "POST";
+
+        email.name = "email";
+
+        let isSubmitting = false;
+
+
+        function showNewsletterMessage(type, message) {
+
+            status.className = "newsletter-status " + type;
+
+            status.textContent = message;
+
+            status.hidden = false;
+
+        }
+
+
+        newsletterForm.addEventListener("submit", async function (event) {
 
             event.preventDefault();
 
-            const email = newsletterForm.querySelector(
-                'input[type="email"]'
+            if (isSubmitting) return;
+
+            if (!newsletterForm.reportValidity()) return;
+
+
+            // Prepare newsletter information
+
+            const formData = new FormData(newsletterForm);
+
+            formData.set("email", email.value.trim());
+
+            formData.set(
+                "_subject",
+                "New Wanderly Newsletter Subscription"
             );
 
-            if (!email || !email.checkValidity()) {
-                alert("Please enter a valid email address.");
-                return;
+            formData.set("source", "Wanderly Home Page");
+
+            formData.set(
+                "Submitted At",
+                new Date().toISOString()
+            );
+
+
+            // Prevent duplicate submissions
+
+            isSubmitting = true;
+
+            const originalButtonText = button.textContent;
+
+            button.disabled = true;
+
+            email.disabled = true;
+
+            button.textContent = "Subscribing...";
+
+            newsletterForm.setAttribute("aria-busy", "true");
+
+
+            showNewsletterMessage(
+                "loading",
+                "Please wait while we process your subscription."
+            );
+
+
+            try {
+
+                const response = await fetch(endpoint, {
+
+                    method: "POST",
+
+                    body: formData,
+
+                    headers: {
+                        "Accept": "application/json"
+                    }
+
+                });
+
+
+                if (response.ok) {
+
+                    newsletterForm.reset();
+
+                    showNewsletterMessage(
+
+                        "success",
+
+                        "Thank you! Your newsletter subscription request has been received."
+
+                    );
+
+                } else {
+
+                    const result = await response.json().catch(
+                        () => ({})
+                    );
+
+                    const errors = Array.isArray(result.errors)
+
+                        ? result.errors
+                            .map(error => error.message)
+                            .filter(Boolean)
+                            .join(" ")
+
+                        : "";
+
+                    showNewsletterMessage(
+
+                        "error",
+
+                        errors ||
+                        "Subscription failed. Please try again."
+
+                    );
+
+                }
+
+            } catch (error) {
+
+                showNewsletterMessage(
+
+                    "error",
+
+                    "We could not verify your subscription. Please check your internet connection before retrying."
+
+                );
+
+                console.error("Newsletter error:", error);
+
+            } finally {
+
+                isSubmitting = false;
+
+                button.disabled = false;
+
+                email.disabled = false;
+
+                button.textContent = originalButtonText;
+
+                newsletterForm.removeAttribute("aria-busy");
+
             }
-
-            alert("Thank you for your interest in Wanderly! Newsletter registration is currently a demo.");
-
-            newsletterForm.reset();
 
         });
 
@@ -222,11 +385,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const modal = document.createElement("div");
 
     modal.id = "wanderlySearch";
+
     modal.className = "wanderly-search";
 
     modal.setAttribute("aria-hidden", "true");
 
     modal.innerHTML = `
+
         <div class="search-backdrop"></div>
 
         <div class="search-dialog"
@@ -265,12 +430,13 @@ document.addEventListener("DOMContentLoaded", function () {
             </div>
 
         </div>
+
     `;
 
     document.body.appendChild(modal);
 
 
-    // ADD SEARCH RESULT STYLES
+    // SEARCH RESULT STYLES
 
     const styles = document.createElement("style");
 
@@ -373,13 +539,20 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // SEARCH ELEMENTS
 
-    const input = document.getElementById("wanderlySearchInput");
+    const input = document.getElementById(
+        "wanderlySearchInput"
+    );
 
-    const results = document.getElementById("wanderlySearchResults");
+    const results = document.getElementById(
+        "wanderlySearchResults"
+    );
 
-    const closeButton = document.getElementById("closeWanderlySearch");
+    const closeButton = document.getElementById(
+        "closeWanderlySearch"
+    );
 
     let previousFocus = null;
+
     let previousOverflow = "";
 
 
@@ -407,6 +580,7 @@ document.addEventListener("DOMContentLoaded", function () {
         const heading = document.createElement("p");
 
         heading.className = "search-label";
+
         heading.textContent = title;
 
         results.appendChild(heading);
@@ -432,7 +606,9 @@ document.addEventListener("DOMContentLoaded", function () {
             image.loading = "lazy";
 
             image.addEventListener("error", function () {
+
                 image.style.display = "none";
+
             });
 
 
@@ -478,7 +654,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // OPEN SEARCH
+    // OPEN SEARCH WINDOW
 
     function openSearch() {
 
@@ -508,7 +684,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // CLOSE SEARCH
+    // CLOSE SEARCH WINDOW
 
     function closeSearch() {
 
@@ -521,7 +697,9 @@ document.addEventListener("DOMContentLoaded", function () {
         document.body.style.overflow = previousOverflow;
 
         if (previousFocus) {
+
             previousFocus.focus();
+
         }
 
     }
@@ -542,7 +720,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
-    // LIVE SEARCH
+    // LIVE DESTINATION SEARCH
 
     input.addEventListener("input", function () {
 
@@ -578,14 +756,17 @@ document.addEventListener("DOMContentLoaded", function () {
         });
 
         displayDestinations(
+
             matches,
+
             matches.length + " DESTINATION(S) FOUND"
+
         );
 
     });
 
 
-    // OPEN FIRST SEARCH RESULT WITH ENTER
+    // OPEN FIRST RESULT WITH ENTER
 
     input.addEventListener("keydown", function (event) {
 
@@ -626,12 +807,19 @@ document.addEventListener("DOMContentLoaded", function () {
         if (event.key === "Escape") {
 
             if (modal.classList.contains("active")) {
+
                 closeSearch();
+
             } else {
+
                 closeMenu();
+
             }
 
         }
+
+
+        // Keep keyboard focus inside search window
 
         if (
             event.key === "Tab" &&
@@ -652,6 +840,7 @@ document.addEventListener("DOMContentLoaded", function () {
             ) {
 
                 event.preventDefault();
+
                 last.focus();
 
             } else if (
@@ -660,6 +849,7 @@ document.addEventListener("DOMContentLoaded", function () {
             ) {
 
                 event.preventDefault();
+
                 first.focus();
 
             }
