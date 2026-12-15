@@ -112,8 +112,11 @@ This project was developed as a group project for the Web Design course.
 
 **Team Members:**  
 Eleanor Zainab Conteh
+
 Chernor Sulaiman Bah
-Rebbecca Finda Boima
+
+Rebecca Finda Boima
+
 Prince M'bayinga Kabia
 
 ## GitHub Repository
