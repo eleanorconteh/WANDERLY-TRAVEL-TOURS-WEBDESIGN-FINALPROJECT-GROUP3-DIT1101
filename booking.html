@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Booking | Wanderly Travel & Tours</title>
+
+    <link rel="stylesheet" href="css/booking.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        <div>
+            <h2>Wanderly</h2>
+            <small>TRAVEL & TOURS</small>
+        </div>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="about.html">About</a>
+        <a href="packages.html">Tour & Packages</a>
+        <a href="tour-details.html">Tour Details</a>
+        <a href="booking.html" class="active" aria-current="page">Booking</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+
+        <button class="search-btn" type="button" aria-label="Search">
+            <svg width="22" height="22" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="10" cy="10" r="6"></circle>
+                <path d="M14.5 14.5L20 20"></path>
+            </svg>
+        </button>
+
+        <button class="menu-btn" id="menuBtn" type="button"
+                aria-label="Open menu" aria-expanded="false"
+                aria-controls="navLinks">☰</button>
+
+        <a href="#bookingForm" class="plan-btn">
+            Plan Your Trip →
+        </a>
+
+    </div>
+
+</header>
+
+<main>
+
+    <!-- BOOKING HERO -->
+
+    <section class="booking-hero">
+
+        <div class="hero-content">
+            <span>BOOKING</span>
+
+            <h1>Book Your <em>Adventure</em></h1>
+
+            <p>
+                Reserve your favourite tour and get ready
+                for an unforgettable experience.
+            </p>
+        </div>
+
+        <div class="hero-image"></div>
+
+    </section>
+
+    <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <strong>Booking</strong>
+    </div>
+
+    <!-- BOOKING SECTION -->
+
+    <section class="booking-section">
+
+        <aside class="booking-sidebar">
+
+            <article class="booking-card">
+
+                <h2>Your Selected Tour</h2>
+
+                <div class="selected-tour">
+
+                    <img id="tourImage"
+                         src="images/tokeh-beach.jpg"
+                         alt="Tokeh Beach">
+
+                    <div class="tour-information">
+
+                        <h3 id="tourName">Tokeh Beach Escape</h3>
+
+                        <p>⌖ <span id="tourLocation">Tokeh, Sierra Leone</span></p>
+
+                        <p>◷ <span id="tourDuration">2 Days / 1 Night</span></p>
+
+                        <p>♧ <span id="tourGuests">1–10 Guests</span></p>
+
+                        <strong id="tourPrice">SLE 900 / person</strong>
+
+                    </div>
+
+                </div>
+
+                <div class="estimated-price">
+                    <span>Estimated Total</span>
+                    <strong id="totalPrice">SLE 900</strong>
+                </div>
+
+                <a href="packages.html" class="change-tour">
+                    Change your tour →
+                </a>
+
+            </article>
+
+            <article class="booking-card">
+
+                <h2>Booking Information</h2>
+
+                <div class="information-box">
+
+                    <p>✓ Instant booking request</p>
+                    <p>✓ Secure and easy process</p>
+                    <p>✓ Get confirmation via email or phone</p>
+                    <p>✓ Dedicated support throughout your trip</p>
+
+                </div>
+
+                <p class="small-note">
+                    Our team will confirm your booking,
+                    availability and final price before payment.
+                </p>
+
+                <a href="contact.html" class="change-tour">
+                    Need help? Contact our support team →
+                </a>
+
+            </article>
+
+        </aside>
+
+        <!-- BOOKING FORM -->
+
+        <article class="booking-form-card">
+
+            <div class="form-heading">
+
+                <h2><span>▦</span> Booking Form</h2>
+
+                <p>
+                    Fill in your details below to book your tour.
+                    Our team will contact you to confirm.
+                </p>
+
+            </div>
+
+            <form id="bookingForm" action="https://formspree.io/f/mvkrraqk" method="POST">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="fullName">Full Name *</label>
+
+                        <input type="text"
+                               id="fullName"
+                               name="fullName"
+                               placeholder="Enter your full name"
+                               autocomplete="name"
+                               required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="email">Email Address *</label>
+
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="Enter your email"
+                               autocomplete="email"
+                               required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="phone">Phone Number *</label>
+
+                        <input type="tel"
+                               id="phone"
+                               name="phone"
+                               placeholder="+232 Enter phone number"
+                               autocomplete="tel"
+                               required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="guests">Number of Guests *</label>
+
+                        <select id="guests" name="guests" required>
+
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5 Guests</option>
+                            <option value="6">6 Guests</option>
+                            <option value="7">7 Guests</option>
+                            <option value="8">8 Guests</option>
+                            <option value="9">9 Guests</option>
+                            <option value="10">10 Guests</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="tourSelect">Tour / Package *</label>
+
+                        <select id="tourSelect" name="tour" required>
+                            <option value="">Select your tour</option>
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="travelDate">Travel Date *</label>
+
+                        <input type="date"
+                               id="travelDate"
+                               name="travelDate"
+                               required>
+
+                    </div>
+
+                    <div class="form-group full-width">
+
+                        <label for="requests">
+                            Special Requests (Optional)
+                        </label>
+
+                        <textarea id="requests"
+                                  name="requests"
+                                  rows="5"
+                                  placeholder="Any dietary needs, special occasions, accessibility requirements, etc."></textarea>
+
+                    </div>
+
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Submit Booking Request →
+                </button>
+
+                <p class="form-note">
+                    * Required fields. Your booking is subject
+                    to availability and confirmation.
+                </p>
+
+                <div id="bookingMessage"
+                     role="status"
+                     aria-live="polite"
+                     hidden></div>
+
+            </form>
+
+        </article>
+
+    </section>
+
+    <!-- BENEFITS -->
+
+    <section class="benefits-grid">
+
+        <div class="benefit-item">
+            <span>♢</span>
+            <h3>Secure Booking</h3>
+            <p>Your information is handled with care.</p>
+        </div>
+
+        <div class="benefit-item">
+            <span>▦</span>
+            <h3>Flexible Dates</h3>
+            <p>Choose a travel date that suits you.</p>
+        </div>
+
+        <div class="benefit-item">
+            <span>◇</span>
+            <h3>Best Prices</h3>
+            <p>Great value for memorable experiences.</p>
+        </div>
+
+        <div class="benefit-item">
+            <span>♧</span>
+            <h3>24/7 Support</h3>
+            <p>We're here to assist with your journey.</p>
+        </div>
+
+    </section>
+
+    <!-- HOW BOOKING WORKS -->
+
+    <section class="booking-process">
+
+        <div class="section-heading">
+            <span>WHAT'S NEXT?</span>
+            <h2>How Your Booking Works</h2>
+        </div>
+
+        <div class="process-grid">
+
+            <article class="process-card">
+
+                <span>01</span>
+
+                <h3>Send your request</h3>
+
+                <p>
+                    Complete the booking form with your
+                    travel details and preferred date.
+                </p>
+
+            </article>
+
+            <article class="process-card">
+
+                <span>02</span>
+
+                <h3>We confirm with you</h3>
+
+                <p>
+                    Our team checks availability and
+                    contacts you with the booking details.
+                </p>
+
+            </article>
+
+            <article class="process-card">
+
+                <span>03</span>
+
+                <h3>Get ready to explore</h3>
+
+                <p>
+                    Prepare for your adventure and
+                    discover the beauty of Sierra Leone.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- FAQ -->
+
+    <section class="faq-section">
+
+        <div class="section-heading">
+
+            <span>WE'RE HERE TO HELP</span>
+
+            <h2>Frequently Asked Questions</h2>
+
+        </div>
+
+        <div class="faq-grid">
+
+            <details class="faq-item">
+                <summary>When will my booking be confirmed?</summary>
+                <p>
+                    Our team will contact you after checking
+                    availability and reviewing your request.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Can I change my travel date?</summary>
+                <p>
+                    Yes. Contact our team to request a new date,
+                    subject to availability and booking conditions.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Do I need to pay now?</summary>
+                <p>
+                    No payment is required to complete this form.
+                    Payment arrangements will be confirmed separately.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Can I make a booking for a group?</summary>
+                <p>
+                    Yes. Select your number of guests or contact
+                    our team for larger group arrangements.
+                </p>
+            </details>
+
+        </div>
+
+    </section>
+
+    <!-- CALL TO ACTION -->
+
+    <section class="story-cta">
+
+        <div>
+            <h2>Your next unforgettable journey starts here.</h2>
+
+            <p>
+                Have a question before booking?
+                We're ready to help you plan your adventure.
+            </p>
+        </div>
+
+        <a href="contact.html">Contact Our Team →</a>
+
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-grid">
+
+        <div class="footer-brand">
+
+            <a href="index.html" class="logo">
+                <span class="logo-symbol">▲</span>
+                <div>
+                    <h2>Wanderly</h2>
+                    <small>TRAVEL & TOURS</small>
+                </div>
+            </a>
+
+            <p>
+                Discover the beauty of Sierra Leone
+                and create unforgettable memories with us.
+            </p>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="about.html">About Us</a>
+            <a href="packages.html">Tour & Packages</a>
+            <a href="tour-details.html">Tour Details</a>
+            <a href="booking.html">Booking</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Popular Destinations</h3>
+
+            <a href="tour-details.html?id=tokeh-beach">Tokeh Beach</a>
+            <a href="tour-details.html?id=banana-island">Banana Island</a>
+            <a href="tour-details.html?id=river-number-two">River Number Two Beach</a>
+            <a href="tour-details.html?id=bunce-island">Bunce Island</a>
+            <a href="tour-details.html?id=tacugama">Tacugama Sanctuary</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Contact Us</h3>
+
+            <p>+232 XXX XXX</p>
+            <p>hello@wanderly.com</p>
+            <p>Freetown, Sierra Leone</p>
+
+            <a href="#bookingForm" class="footer-btn">
+                Plan Your Trip →
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 Wanderly. All rights reserved.
+    </div>
+
+</footer>
+
+<script src="js/booking.js"></script>
+
+</body>
+</html>
