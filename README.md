@@ -23,6 +23,29 @@ The project aims to make it easier for tourists to explore Sierra Leone and acce
 6. **Booking:** Allows visitors to submit booking enquiries.
 7. **Contact:** Provides contact information and an enquiry form.
 
+## Website Screenshots
+
+### Home Page
+![Home Page](screenshots/home-page.png)
+
+### About Page
+![About Page](screenshots/about-page.png)
+
+### Destinations Page
+![Destinations Page](screenshots/destinations-page.png)
+
+### Tour & Packages Page
+![Tour & Packages Page](screenshots/packages-page.png)
+
+### Tour Details Page
+![Tour Details Page](screenshots/tour-details-page.png)
+
+### Booking Page
+![Booking Page](screenshots/booking-page.png)
+
+### Contact Page
+![Contact Page](screenshots/contact-page.png)
+
 ## Key Features
 
 - Mobile navigation menu across multiple pages.
