@@ -119,6 +119,8 @@ Rebecca Finda Boima
 
 Prince M'bayinga Kabia
 
+Aminata M Bah
+
 ## GitHub Repository
 
 **Repository Link:**  
